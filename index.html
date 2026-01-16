@@ -1,0 +1,193 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>About Bakare</title>
+
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <style>
+        body {
+            /* ... your existing styles ... */
+            padding: 20px;          /* less padding on small screens */
+            background-color: lightblue;  /* or #f0f8ff for very light blue */
+            font-family: Arial, sans-serif;
+            margin: 0;
+            min-height: 100vh;
+            display: flex;
+            flex-direction: column;
+            align-items: center; /* centers everything horizontally */        
+        }
+
+        img {
+        border-radius: 50%; /* this makes it round circle 8/
+        WIDTH: 180px; /* same size */
+        height:180px; /* square so same size */
+        object-fit: cover; /* photo fills the circle nicely */
+        display:block;
+        margin: 20px auto; /* centers the photo */
+        border: 4px solid navy; /* nice border color  */ 
+        box-shadow: 0 4px 8px rgba(0, 0, 0, 2); /* soft shadow for 3d look */
+    }
+
+    p {
+        font-weight: bold; /* for other styles like font to remain the same and only p remains bold*/
+
+    }
+        @media (max-width: 600px) {}
+        h1 {
+            color:navy;
+            text-align: center;
+        }
+
+        p {
+            font: size 25px;/*smaller heading on phones */
+            line-height: 1;            
+        }
+
+        h2 {
+            color: darkgreen;
+        }
+
+        ul {
+            font-size:20px;
+        }
+
+        a {
+            color: navy;
+            text-decoration: none; /* no underline */
+            font-weight: bold;
+        }
+
+        a:hover {
+            color: red;
+            text-decoration: underline;
+        }
+
+        #darkModeButton {
+            background-color: gray;
+            color: white;
+            padding: 6px 10px;
+            font-size: 18px;
+            border: none;
+            border-radius: 8px;
+            cursor: pointer; /* hand icon when hover */
+            display: block;
+            margin: 20px;
+        }
+
+        #darkModeButton:hover {
+            background-color: darkgray; /* to change the color when icon is on it */
+        }
+
+        .social-link {
+            display: inline-block;
+            background-color: blue;
+            color: white;
+            padding: 12px 24px;
+            font-size: 18px;
+            text-decoration: none;
+            border-radius: 30px;
+            margin: 20px 0;
+            transition: background-color 0.3s;
+        }
+
+        .social-link {
+            background-color: #0d95e8;
+        }
+
+        body.dark {
+            background-color: black;
+            color: white;
+        }
+
+        body.dark h1, body.dark h2 {
+            color:lightblue;
+        }
+
+        body.dark p, body.dark li, body.dark a {
+            color:lightgray;
+        }
+
+        body.dark form {
+            background-color: #1f1f1f;
+            border: 1px solid #555;
+        }
+
+        body.dark input, body.dark textarea {
+            background-color: #333;
+            color: #fff;
+            border: 1px solid #555
+        }
+
+        body.dark button {
+            background-color: #4a4a4a;
+            color: #fff;
+        }
+
+        body.dark button:hover {
+            background-color: #5e5e5e;
+        }
+    </style>
+</head>
+<body>
+
+<nav style="margin: 20px 0; text-align: center;">
+    <a href="about-me.html">Home</a>
+    <a href="contact.html">Contact</a>
+</nav>
+
+    <div class="main-content">
+
+    <h1>Hello! My name is Dynamite</h1>
+
+    <img src="my-photo.png" alt="My Photo" width="200">
+    <h2>connect with me</h2>
+
+    <a href="https://x.com/yp_dynamite"
+    target="_blank" class="social-link"> Follow me on X @yp_dynamite
+    </a>
+
+    
+    <p> I live in <strong>Nigeria.</strong> </p>
+    <p> <strong>I want to learn how to build websites.</strong> </p>
+    <p> Today I made my first page</p>
+
+    <h2> Things I like</h2>
+    <ul>
+        <li>Music</li>
+        <li>Football</li>
+        <li>Food (Jollof rice)</li>
+    </ul>
+
+        <h2>Find me online</h2>
+
+    <p>
+        <a href="https://twitter.com/yp_dynamite"
+    target="_blank">Contact us on X</a>
+    </p>
+
+    <button id="darkModeButton">Dark Mode</button>
+    
+    <script>
+     const darkButton = document.getElementById("darkModeButton");
+     const body = document.body;
+
+     let isDark = false;
+
+     darkButton.onclick = function() {
+        if (isDark) {
+            body.classList.remove("dark");
+            darkButton.textContent = "Dark Mode";
+            isDark = false;
+        } else {
+            body.classList.add("dark")
+            darkButton.textContent = "Light Mode";
+            isDark = true
+        }
+     };
+    </script>
+        
+        </div>
+
+    </body>
+    </html>
